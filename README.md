@@ -9,8 +9,8 @@ Claude ("Bravo Digital Solutions — Rediseño web").
 | Archivo | Contenido |
 |---|---|
 | `index.html` | Home: Bravo Boxes primero, para quién trabajamos, consultoría, industrias, resumen de desarrollo de software y apps, clientes, nosotros y contacto. |
-| `bravo-boxes.html` | Landing de Bravo Boxes (SaaS + consultoría). Sin precios. |
-| `appro-erp-y-apps.html` | Landing de APPro ERP y apps. Los botones de acción llevan a approerp.com. |
+| `bravo-boxes.html` | Landing de Bravo Boxes (SaaS + consultoría), con la sección de planes. Sin precios. |
+| `appro-erp-y-apps.html` | Landing de APPro ERP y apps. Los planes y los botones de acción llevan a approerp.com. |
 | `pt/` | Las mismas tres páginas en portugués de Brasil: `index.html`, `bravo-boxes.html` y `appro-erp-e-apps.html`. |
 | `assets/img/` | Imágenes y logos, compartidos por los dos idiomas. |
 

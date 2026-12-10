@@ -11,7 +11,11 @@ Claude ("Bravo Digital Solutions — Rediseño web").
 | `index.html` | Home: Bravo Boxes primero, para quién trabajamos, consultoría, industrias, resumen de desarrollo de software y apps, clientes, nosotros y contacto. |
 | `bravo-boxes.html` | Landing de Bravo Boxes (SaaS + consultoría). Sin precios. |
 | `appro-erp-y-apps.html` | Landing de APPro ERP y apps. Los botones de acción llevan a approerp.com. |
-| `assets/img/` | Imágenes y logos. |
+| `pt/` | Las mismas tres páginas en portugués de Brasil: `index.html`, `bravo-boxes.html` y `appro-erp-e-apps.html`. |
+| `assets/img/` | Imágenes y logos, compartidos por los dos idiomas. |
+
+Cada página tiene en el menú un selector ES / PT que lleva a su versión en el
+otro idioma.
 
 Bravo Boxes y APPro ERP van separados a propósito: Boxes no menciona APPro y la
 página de APPro no menciona Boxes.
@@ -34,6 +38,7 @@ conviene guardar una copia del WordPress actual.
   Michelin y Bridgestone. Faltan logos de clientes de Argentina.
 - **CRM Michelin**: falta el alcance.
 - **Testimonios** de Marsili y Stop and Go: faltan los enlaces.
+- **Portugués**: que alguien de Brasil revise los textos.
 - **Fuentes**: se cargan desde Google Fonts (Inter y Source Serif 4).
 
 ## Datos

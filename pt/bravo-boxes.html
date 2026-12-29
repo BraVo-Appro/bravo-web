@@ -1,11 +1,16 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" translate="no">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bravo Boxes</title>
 <meta name="description" content="Bravo Boxes: plataforma com IA que otimiza a organização de oficinas, borracharias, centros automotivos, distribuidoras e fabricantes para fazer mais com menos.">
 <link rel="icon" href="../assets/img/bravo-logo.png">
+<link rel="canonical" href="https://bravodigitalsolutions.net/pt/bravo-boxes.html">
+<link rel="alternate" hreflang="es" href="https://bravodigitalsolutions.net/bravo-boxes.html">
+<link rel="alternate" hreflang="pt-BR" href="https://bravodigitalsolutions.net/pt/bravo-boxes.html">
+<link rel="alternate" hreflang="x-default" href="https://bravodigitalsolutions.net/bravo-boxes.html">
+<meta name="google" content="notranslate">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&amp;display=swap" rel="stylesheet">
 <style>
@@ -52,7 +57,7 @@ img{max-width:100%}
 <a href="bravo-boxes.html" style="color: #FFFFFF; text-decoration: underline; text-underline-offset: 6px">Bravo Boxes</a>
 <a href="#planes" style="color: #FFFFFF; text-decoration: none">Planos</a>
 <a href="appro-erp-e-apps.html" style="color: #FFFFFF; text-decoration: none">APPro ERP e apps</a>
-<a href="../bravo-boxes.html" lang="es" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 500; border: 1px solid rgba(255,255,255,0.4); padding: 6px 10px"><svg aria-hidden="true" width="21" height="14" viewBox="0 0 21 14" style="display: block; flex: none"><rect width="21" height="14" fill="#AA151B"/><rect y="3.5" width="21" height="7" fill="#F1BF00"/></svg>ES</a>
+<a href="../bravo-boxes.html?lang=es" lang="es" style="display: inline-flex; align-items: center; gap: 8px; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 500; border: 1px solid rgba(255,255,255,0.4); padding: 6px 10px"><svg aria-hidden="true" width="21" height="14" viewBox="0 0 21 14" style="display: block; flex: none"><rect width="21" height="14" fill="#AA151B"/><rect y="3.5" width="21" height="7" fill="#F1BF00"/></svg>ES</a>
 <a href="#demo" style="color: #0A0F1A; background: #FFFFFF; text-decoration: none; font-weight: 500; padding: 12px 18px">Agendar demo</a>
 </div>
 <details class="nav-movil"><summary><span aria-hidden="true">☰</span> Menu</summary>
@@ -61,7 +66,7 @@ img{max-width:100%}
 <a href="bravo-boxes.html">Bravo Boxes</a>
 <a href="#planes">Planos</a>
 <a href="appro-erp-e-apps.html">APPro ERP e apps</a>
-<a href="../bravo-boxes.html" lang="es" style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="21" height="14" viewBox="0 0 21 14" style="display: block; flex: none"><rect width="21" height="14" fill="#AA151B"/><rect y="3.5" width="21" height="7" fill="#F1BF00"/></svg>Español</a>
+<a href="../bravo-boxes.html?lang=es" lang="es" style="display: flex; align-items: center; gap: 12px"><svg aria-hidden="true" width="21" height="14" viewBox="0 0 21 14" style="display: block; flex: none"><rect width="21" height="14" fill="#AA151B"/><rect y="3.5" width="21" height="7" fill="#F1BF00"/></svg>Español</a>
 <a href="#demo" class="cta">Agendar demo</a>
 </div>
 </details>
@@ -237,5 +242,6 @@ img{max-width:100%}
 </footer>
 
 </div>
+<script>document.querySelectorAll('a[lang]').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('bravo-idioma',/^pt/i.test(a.lang)?'pt':'es')}catch(e){}})});</script>
 </body>
 </html>
